@@ -3,7 +3,7 @@ from mysql.connector import errorcode
 from datetime import datetime, date, timedelta
 
 class GymDatabase:
-    def __init__(self, host="localhost", user="root", password="3yaseber3", database="gym_db"):
+    def __init__(self, host="localhost", user="root", password="YOUR_PASSWORD", database="gym_db"):
         self.db_config = {'host': host, 'user': user, 'password': password, 'database': database}
         try:
             self.conn = mysql.connector.connect(**self.db_config)
